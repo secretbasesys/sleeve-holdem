@@ -44,7 +44,14 @@
 | 봇 시뮬 `tools/sim_test.py 60` (캠페인 60런) | 완주 **22/60 (36.7%)** · 평균 6.05 테이블 · 평균 28.7핸드 · 예외 0 · 120런 재현 31.7% |
 | 봇 시뮬 커버리지 | 살롱 10곳 전부 · 인장 8/8 · 배지 18/20 픽업(20종 전부 cov에서 발동 확인) · 소매 확장 30런 · 리버 역전 12런 |
 | E2E `tools/qa.py` 5해상도 (320×568·360×640·390×844·844×390 실터치, 1280×800 실마우스) | **86 × 5 = 430 / 430** · 콘솔 0 · 가로 오버플로 0 · 겹침 0 |
-| 라이브 스모크 `tools/live_smoke.py` | 아래 결과 참조 |
+| 라이브 스모크 `tools/live_smoke.py` | **26 / 26** — HTTP 200 · md5 `80e88f08…` 일치 · 1,649,665 B · 허브 카드 NEW 등록 확인 |
+
+## 배포
+
+- 라이브: https://secretbasesys.github.io/sleeve-holdem/ — HTTP 200 · 1,649,665 B · md5 `80e88f08660583e8e936a0265c14e820` (로컬 `index.html`·백업 `downloads/sleeve-holdem.html`과 일치)
+- 저장소: `secretbasesys/sleeve-holdem` (`main`, 커밋 `58d370f` + 문서 커밋)
+- 아케이드 허브: `secretbasesys/secretbasesys.github.io` 커밋 `09bb431` — `games.json` 맨 위 `sleeve-holdem` NEW 등록(총 44편) · `thumbs/sleeve-holdem.webp` 960×540 25.8KB
+- 단일 파일 백업: `downloads/sleeve-holdem.html`
 
 ## 소스 구조
 
