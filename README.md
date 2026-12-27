@@ -70,8 +70,8 @@
 ## 배포
 
 - 라이브: https://secretbasesys.github.io/sleeve-holdem/ — HTTP 200 · 1,732,077 B · md5 `e82ce524effbb3144c7d9f21852ecc51` (로컬 `index.html`·백업 `downloads/sleeve-holdem.html`과 일치)
-- 저장소: `secretbasesys/sleeve-holdem` (`main`, 게임 커밋 + 문서 커밋)
-- 아케이드 허브: `secretbasesys/secretbasesys.github.io` — `games.json`의 `sleeve-holdem` 항목만 v1.1.0으로 갱신(병렬 `duel-heads-up` 항목·NEW 배지 보존, 총 45편) · `thumbs/sleeve-holdem.webp` 960×540 27.6KB(새 쇼다운 화면)
+- 저장소: `secretbasesys/sleeve-holdem` (`main`, 커밋 `8d8d26a` + 문서 커밋)
+- 아케이드 허브: `secretbasesys/secretbasesys.github.io` 커밋 `a21e54d`(= `043ed51` 위 rebase) — `games.json`의 `sleeve-holdem` 항목만 v1.1.0으로 갱신(병렬 `duel-heads-up` 항목·NEW 배지 보존, 총 45편) · `thumbs/sleeve-holdem.webp` 960×540 27.6KB(새 쇼다운 화면)
 - 단일 파일 백업: `downloads/sleeve-holdem.html`
 
 ## 소스 구조
